@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gosum-check"
+version = "0.1.0"
+description = "Offline checker for Go go.sum checksum formatting, module/go.mod pairing, conflicting hashes, and h1 dirhash computation."
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+keywords = ["go", "golang", "go-sum", "dirhash", "checksum", "validation", "cli", "offline"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Software Development :: Quality Assurance",
+]
+dependencies = []
+
+[project.scripts]
+gosum-check = "gosum_check:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/gosum-check"
+Repository = "https://github.com/bde-labs/gosum-check"
+Issues = "https://github.com/bde-labs/gosum-check/issues"
+
+[tool.setuptools.packages.find]
+include = ["gosum_check*"]

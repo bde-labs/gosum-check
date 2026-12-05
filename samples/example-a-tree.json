@@ -1,0 +1,8 @@
+{
+  "module": "example.com/a",
+  "version": "v1.0.0",
+  "files": {
+    "example.com/a@v1.0.0/go.mod": {"text": "module example.com/a\n\ngo 1.21\n"},
+    "example.com/a@v1.0.0/a.go": {"hex": "7061636b61676520610a"}
+  }
+}
