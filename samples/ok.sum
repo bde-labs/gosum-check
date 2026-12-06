@@ -1,0 +1,8 @@
+example.com/a v1.0.0 h1:bnjUOPL3XLk8nD9gQ0SbNkP74zk64PqrTaQ52SNhjfQ=
+example.com/a v1.0.0/go.mod h1:DhNAN5ESgofBjUyC9S2g6VCJUhcIDhtNzG+3JuOOhyg=
+example.com/b v1.2.3 h1:ktNTBS3s9r2srXt5fEGXwX2vtNSjTMINL++0sASKpIo=
+example.com/b v1.2.3/go.mod h1:rjc9Jkp/xiv8OktC5V16OuYntMeTjs1dkvTkFbgnZKw=
+example.com/b v1.10.0 h1:9grpCRGZb+lSmsERMB9AuYCvjDpwJHqxLmMbxdNmFFk=
+example.com/b v1.10.0/go.mod h1:rjc9Jkp/xiv8OktC5V16OuYntMeTjs1dkvTkFbgnZKw=
+golang.org/x/mod v0.43.0 h1:MFuq5J6s35W9D3IjkwyWc9vHh0nENOrt5K8Iof4ofmg=
+golang.org/x/mod v0.43.0/go.mod h1:4ec1JnuyBz5+FIVhg86UsA39YG8BpnrZdJYSNHmGzHY=

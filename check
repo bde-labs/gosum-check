@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+set -eu
+cd "$(dirname "$0")"
+export PYTHONDONTWRITEBYTECODE=1
+python3 -B -m unittest discover -s tests -t .
+python3 -B -m gosum_check check samples/ok.sum --require-pairs --tree samples/example-a-tree.json > /dev/null
+python3 -B -m gosum_check --json check samples/ok.sum --require-pairs --tree samples/example-a-tree.json > /dev/null
+python3 -B -m gosum_check hash samples/example-a-tree.json > /dev/null
+python3 -B -m gosum_check --json hash samples/example-a-tree.json > /dev/null
+status=0
+python3 -B -m gosum_check check samples/bad.sum --require-pairs --tree samples/example-a-tree.json > /dev/null || status=$?
+[ "$status" -eq 1 ]
+status=0
+python3 -B -m gosum_check hash samples/bad-tree.json > /dev/null 2>&1 || status=$?
+[ "$status" -eq 2 ]
+[ -z "$(find . \( -name __pycache__ -o -name '*.pyc' \) -print)" ]
